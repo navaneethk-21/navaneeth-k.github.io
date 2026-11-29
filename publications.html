@@ -1,258 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Publications | Navaneeth Kombilath</title>
-  
+  <meta name="description" content="Presentations, patent and awards of Navaneeth Kombilath.">
+  <link rel="canonical" href="https://navaneethk-21.github.io/navaneeth-k.github.io/publications.html">
+  <meta name="theme-color" content="#0f1629">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Link previews (WhatsApp, Slack, email, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Navaneeth Kombilath">
+  <meta property="og:title" content="Publications | Navaneeth Kombilath">
+  <meta property="og:description" content="Presentations, patent and awards of Navaneeth Kombilath.">
+  <meta property="og:url" content="https://navaneethk-21.github.io/navaneeth-k.github.io/publications.html">
+  <meta property="og:image" content="https://navaneethk-21.github.io/navaneeth-k.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Navaneeth Kombilath, physicist">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #0a0d13;
-      --surface: #111520;
-      --border: #1e2a42;
-      --accent: #4f9cf9;
-      --accent2: #7dd3c8;
-      --text: #dce6f5;
-      --muted: #6b7fa3;
-      --highlight: #f0e6c8;
-      --tag-bg: #162033;
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: 'EB Garamond', Georgia, serif;
-      font-size: 18px;
-      line-height: 1.7;
-      min-height: 100vh;
-    }
-    #stars { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
-    #stars span { position: absolute; border-radius: 50%; background: white; animation: twinkle var(--d,4s) ease-in-out infinite; opacity: 0; }
-    @keyframes twinkle { 0%,100%{opacity:0} 50%{opacity:var(--op,0.6)} }
-    .page { position: relative; z-index: 1; }
-
-    /* NAV */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 1rem 3rem;
-      background: rgba(10,13,19,0.88);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-logo { font-family:'DM Mono',monospace; font-size:.85rem; color:var(--accent); letter-spacing:.08em; text-decoration:none; }
-    .nav-links { display:flex; gap:2rem; list-style:none; }
-    .nav-links a { font-family:'DM Mono',monospace; font-size:.76rem; color:var(--muted); text-decoration:none; letter-spacing:.06em; transition:color .2s; padding:.3rem 0; border-bottom:2px solid transparent; }
-    .nav-links a:hover, .nav-links a.active { color:var(--accent); border-bottom-color:var(--accent); }
-
-    /* PAGE WRAPPER */
-    .page-content { max-width: 900px; margin: 0 auto; padding: 7rem 3rem 5rem; }
-
-    /* SECTION HEADER */
-    .section-label { font-family:'DM Mono',monospace; font-size:.7rem; color:var(--accent); letter-spacing:.22em; text-transform:uppercase; margin-bottom:.4rem; }
-    .section-title { font-size:2.2rem; font-weight:500; color:var(--highlight); margin-bottom:2.2rem; border-bottom:1px solid var(--border); padding-bottom:.7rem; }
-
-    /* CARDS */
-    .card {
-      background:var(--surface); border:1px solid var(--border); border-radius:8px;
-      padding:1.6rem 1.8rem; margin-bottom:1.4rem;
-      transition:border-color .2s, transform .2s;
-    }
-    .card:hover { border-color:var(--accent2); transform:translateY(-2px); }
-    .card-meta { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.4rem; margin-bottom:.4rem; }
-    .card-title { font-size:1.1rem; font-weight:600; color:var(--highlight); }
-    .card-date { font-family:'DM Mono',monospace; font-size:.72rem; color:var(--muted); }
-    .card-inst { font-size:.88rem; color:var(--accent2); font-style:italic; margin-bottom:.7rem; }
-    .card-desc { font-size:.93rem; color:var(--muted); margin-bottom:.9rem; }
-    .card-desc ul { margin-left:1.3rem; }
-    .card-desc li { margin-bottom:.25rem; }
-    .tags { display:flex; flex-wrap:wrap; gap:.45rem; margin-bottom:.9rem; }
-    .tag { font-family:'DM Mono',monospace; font-size:.67rem; padding:.18rem .6rem; border-radius:20px; background:var(--tag-bg); color:var(--accent); border:1px solid var(--border); }
-
-    /* POPUP BUTTON */
-    .btn-popup {
-      font-family:'DM Mono',monospace; font-size:.73rem; padding:.45rem 1.1rem;
-      border-radius:4px; border:1px solid var(--accent); color:var(--accent);
-      background:transparent; cursor:pointer; letter-spacing:.05em;
-      transition:background .2s, color .2s;
-    }
-    .btn-popup:hover { background:var(--accent); color:#0a0d13; }
-
-    /* MODAL OVERLAY */
-    .modal-overlay {
-      display:none; position:fixed; inset:0; z-index:500;
-      background:rgba(5,8,15,0.82); backdrop-filter:blur(6px);
-      align-items:center; justify-content:center;
-    }
-    .modal-overlay.open { display:flex; }
-    .modal {
-      background:var(--surface); border:1px solid var(--border); border-radius:12px;
-      padding:2rem 2.2rem; width:min(560px,92vw); max-height:85vh; overflow-y:auto;
-      position:relative; animation:popIn .25s ease;
-    }
-    @keyframes popIn { from{opacity:0;transform:scale(.94)} to{opacity:1;transform:scale(1)} }
-    .modal-close {
-      position:absolute; top:1rem; right:1.2rem;
-      background:none; border:none; color:var(--muted); font-size:1.4rem;
-      cursor:pointer; line-height:1; transition:color .2s;
-    }
-    .modal-close:hover { color:var(--highlight); }
-    .modal-title { font-size:1.15rem; font-weight:600; color:var(--highlight); margin-bottom:.3rem; }
-    .modal-sub { font-size:.85rem; color:var(--muted); font-style:italic; margin-bottom:1.4rem; }
-    .modal-section-label { font-family:'DM Mono',monospace; font-size:.68rem; color:var(--accent); letter-spacing:.12em; text-transform:uppercase; margin-bottom:.5rem; margin-top:1.2rem; }
-    .modal-links { display:flex; flex-direction:column; gap:.55rem; }
-    .modal-links a {
-      display:flex; align-items:center; gap:.6rem;
-      font-size:.92rem; color:var(--accent2); text-decoration:none;
-      padding:.55rem .9rem; border-radius:6px; border:1px solid var(--border);
-      transition:border-color .2s, background .2s;
-    }
-    .modal-links a:hover { border-color:var(--accent2); background:rgba(125,211,200,.06); }
-    .modal-links a .link-icon { font-size:1rem; }
-    .modal-links a .link-label { flex:1; }
-    .modal-links a .link-type { font-family:'DM Mono',monospace; font-size:.65rem; color:var(--muted); }
-    .modal-desc { font-size:.93rem; color:var(--text); margin-bottom:1rem; }
-    .modal-desc ul { margin-left:1.3rem; }
-    .modal-desc li { margin-bottom:.3rem; color:var(--muted); }
-    .modal-tags { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:1rem; }
-
-    /* INTEREST CARDS */
-    .interests-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.1rem; }
-    .interest-card {
-      background:var(--surface); border:1px solid var(--border); border-radius:8px;
-      padding:1.3rem 1.5rem; position:relative; overflow:hidden;
-      transition:border-color .25s, transform .25s;
-    }
-    .interest-card::before { content:''; position:absolute; top:0; left:0; width:3px; height:100%; background:var(--accent); opacity:0; transition:opacity .25s; }
-    .interest-card:hover { border-color:var(--accent); transform:translateY(-3px); }
-    .interest-card:hover::before { opacity:1; }
-    .interest-icon { font-size:1.5rem; margin-bottom:.5rem; }
-    .interest-title { font-size:1rem; font-weight:600; color:var(--highlight); margin-bottom:.35rem; }
-    .interest-desc { font-size:.88rem; color:var(--muted); line-height:1.5; }
-
-    /* PUB CARDS */
-    .pub-card { display:flex; gap:1rem; }
-    .pub-num { font-family:'DM Mono',monospace; font-size:.75rem; color:var(--accent); min-width:28px; padding-top:.15rem; }
-    .pub-title { font-size:1rem; font-weight:500; color:var(--highlight); margin-bottom:.3rem; }
-    .pub-meta { font-size:.85rem; color:var(--muted); font-style:italic; }
-    .pub-badge { display:inline-block; font-family:'DM Mono',monospace; font-size:.65rem; padding:.15rem .55rem; border-radius:3px; background:rgba(79,156,249,.12); color:var(--accent); border:1px solid rgba(79,156,249,.3); margin-top:.5rem; }
-
-    /* SKILLS */
-    .skills-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:1rem; margin-top:1.8rem; }
-    .skill-group-title { font-family:'DM Mono',monospace; font-size:.7rem; color:var(--accent); letter-spacing:.1em; text-transform:uppercase; margin-bottom:.5rem; }
-    .skill-group ul { list-style:none; }
-    .skill-group li { font-size:.88rem; color:var(--muted); padding:.12rem 0; }
-    .skill-group li::before { content:'› '; color:var(--accent2); }
-
-    /* CONTACT */
-    .contact-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:1.1rem; }
-    .contact-card { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:1.3rem; text-decoration:none; transition:border-color .2s,transform .2s; display:flex; flex-direction:column; gap:.35rem; }
-    .contact-card:hover { border-color:var(--accent); transform:translateY(-3px); }
-    .contact-icon { font-size:1.3rem; }
-    .contact-label { font-family:'DM Mono',monospace; font-size:.68rem; color:var(--muted); letter-spacing:.1em; text-transform:uppercase; }
-    .contact-value { font-size:.93rem; color:var(--highlight); }
-
-    /* FOOTER */
-    footer { text-align:center; padding:2rem; font-family:'DM Mono',monospace; font-size:.7rem; color:var(--muted); border-top:1px solid var(--border); }
-
-    @keyframes rotate { to{transform:rotate(360deg)} }
-    @keyframes fadeUp { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:translateY(0)} }
-
-    @media(max-width:700px){
-      nav{padding:1rem 1.2rem;}
-      .nav-links{gap:1rem;}
-      .page-content{padding:5.5rem 1.2rem 3rem;}
-    }
-  </style>
-
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div id="stars"></div>
-<div class="page">
-  
-<nav>
-  <a class="nav-logo" href="index.html">NK//</a>
-  <ul class="nav-links"><li><a href="index.html" class="">Home</a></li><li><a href="research.html" class="">Research</a></li><li><a href="projects.html" class="">Projects</a></li><li><a href="publications.html" class="active">Publications</a></li><li><a href="cv.html" class="">CV</a></li><li><a href="contact.html" class="">Contact</a></li></ul>
-</nav>
-  <div class="page-content">
-    
-<div class="section-label">Publications & Presentations</div>
-<h1 class="section-title">Academic Output</h1>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<div class="card pub-card">
-  <div class="pub-num">[P1]</div>
-  <div>
-    <div class="pub-title">Neutron Star Cooling due to Dark Matter–Induced Neutron Decay</div>
-    <div class="pub-meta">Navaneeth Kombilath · National Undergraduate Physics Conference (NUPC), IISER Tirupati, December 2025</div>
-    <span class="pub-badge">Poster Presentation</span>
-  </div>
-</div>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Navaneeth Kombilath</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="publications.html" aria-current="page">Publications</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<div class="card pub-card">
-  <div class="pub-num">[A1]</div>
-  <div>
-    <div class="pub-title">Indian Patent No. 569461 (2024)</div>
-    <div class="pub-meta">Co-inventor · "A Photodarlington Sensor-Based Device for Fluorometric Analysis and a Process Thereof" · Government of India</div>
-    <span class="pub-badge">Patent Granted</span>
-  </div>
-</div>
+  <main id="main">
+    <h1>Publications and presentations</h1>
 
-<div class="card pub-card">
-  <div class="pub-num">[A2]</div>
-  <div>
-    <div class="pub-title">iGEM 2023 — Best Diagnostics Project & Gold Medal</div>
-    <div class="pub-meta">Hardware Team Head · Grand Jamboree, Paris · OASYS: microfluidic device for clinical depression diagnostics</div>
-    <span class="pub-badge">Award</span>
-  </div>
-</div>
+    <section aria-labelledby="presentations">
+      <h2 id="presentations">Presentations</h2>
+      <ul class="records">
+        <li id="nupc-2025"><p class="when">Dec 2025</p><div><p class="record-title">Neutron star cooling due to dark-matter-induced neutron decay</p><p class="record-meta">Poster, National Undergraduate Physics Conference (NUPC), IISER Tirupati</p></div></li>
+      </ul>
+    </section>
 
-<div class="card pub-card">
-  <div class="pub-num">[C1]</div>
-  <div>
-    <div class="pub-title">Frontier Symposium in Physics 2024</div>
-    <div class="pub-meta">Participant · IISER Thiruvananthapuram, 2024</div>
-    <span class="pub-badge">Conference</span>
-  </div>
-</div>
+    <section aria-labelledby="patent">
+      <h2 id="patent">Patent</h2>
+      <ul class="records">
+        <li><p class="when">2024</p><div><p class="record-title">A photodarlington sensor-based device for fluorometric analysis and a process thereof</p><p class="record-meta">Indian Patent No. 569461, co-inventor. Hardware developed for the iGEM 2023 OASYS project. <a href="https://drive.google.com/file/d/1oCvPK7HhBCDEvTF3Nid9ePKRCm72XdQc/view?usp=sharing">View patent</a></p></div></li>
+      </ul>
+    </section>
 
-  </div>
-  <footer><p>© 2025 Navaneeth Kombilath · navaneeth-k.github.io</p></footer>
-</div>
+    <section aria-labelledby="awards">
+      <h2 id="awards">Awards</h2>
+      <ul class="records">
+        <li><p class="when">2023</p><div><p class="record-title">Best Diagnostics Project and Gold Medal, iGEM Grand Jamboree, Paris</p><p class="record-meta">As hardware team head for OASYS, a microfluidic device for diagnosing clinical depression. <a href="https://2023.igem.wiki/iiser-tvm/awards">iGEM results</a></p></div></li>
+      </ul>
+    </section>
 
+    <section aria-labelledby="conferences">
+      <h2 id="conferences">Conferences attended</h2>
+      <ul class="records">
+        <li><p class="when">2024</p><div><p class="record-title">Frontier Symposium in Physics (FSP 2024)</p><p class="record-meta">IISER Thiruvananthapuram</p></div></li>
+      </ul>
+    </section>
+  </main>
 
-<script>
-  const c = document.getElementById('stars');
-  for(let i=0;i<140;i++){
-    const s=document.createElement('span');
-    const sz=Math.random()*2+0.4;
-    s.style.cssText=`width:${sz}px;height:${sz}px;left:${Math.random()*100}%;top:${Math.random()*100}%;--d:${(Math.random()*5+2).toFixed(1)}s;--op:${(Math.random()*.5+.2).toFixed(2)};animation-delay:${(Math.random()*6).toFixed(1)}s;`;
-    c.appendChild(s);
-  }
-  // reveal on scroll
-  const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)';}}),{threshold:.08});
-  document.querySelectorAll('.card,.interest-card,.contact-card,.pub-card').forEach(el=>{
-    el.style.opacity='0';el.style.transform='translateY(14px)';
-    el.style.transition='opacity .45s ease,transform .45s ease,border-color .2s,box-shadow .2s';
-    obs.observe(el);
-  });
-  // modal logic
-  document.querySelectorAll('[data-modal]').forEach(btn=>{
-    btn.addEventListener('click',()=>{
-      document.getElementById(btn.dataset.modal).classList.add('open');
-    });
-  });
-  document.querySelectorAll('.modal-close,.modal-overlay').forEach(el=>{
-    el.addEventListener('click',e=>{
-      if(e.target===el) e.target.closest('.modal-overlay').classList.remove('open');
-    });
-  });
-  document.querySelectorAll('.modal').forEach(m=>{
-    m.addEventListener('click',e=>e.stopPropagation());
-  });
-</script>
-
+  <footer class="site-footer">
+    <p>© 2026 Navaneeth Kombilath</p>
+    <p><a href="mailto:navaneeth123k@gmail.com">navaneeth123k@gmail.com</a></p>
+  </footer>
 </body>
 </html>
